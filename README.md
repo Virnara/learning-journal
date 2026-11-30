@@ -11,6 +11,7 @@ Catatan perjalanan belajarku dalam memahami pemrograman dan pengembangan web. Be
   - [Perbedaan HTTP `GET`, `POST`, dan Objek `req.body` di Express.js](database/express-get-post.md)
   - [Memahami HTTP Status Code (`200`, `400`, `500`) di Express.js](database/http-status-error-handling.md)
   - [Menyajikan File Frontend dengan `express.static()` dan Perbedaan Lokal vs GitHub](database/express-static-files.md)
+  - [Membaca Data JSON Masuk dengan Middleware `express.json()`](database/express-json-middleware.md)
 - **JavaScript**
   - [Mengambil Data Server dengan `fetch`, `async/await`, dan `try...catch`](javascript/fetch-api-async.md)
   - [Menyaring Data dengan `.filter()`, `.includes()`, dan Operator `&&`](javascript/array-filter-dan-pencarian.md)
