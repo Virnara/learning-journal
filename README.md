@@ -12,6 +12,7 @@ Catatan perjalanan belajarku dalam memahami pemrograman dan pengembangan web. Be
   - [Memahami HTTP Status Code (`200`, `400`, `500`) di Express.js](database/http-status-error-handling.md)
   - [Menyajikan File Frontend dengan `express.static()` dan Perbedaan Lokal vs GitHub](database/express-static-files.md)
   - [Membaca Data JSON Masuk dengan Middleware `express.json()`](database/express-json-middleware.md)
+  - [Perbedaan Output `SELECT` vs `INSERT`, `UPDATE`, dan `DELETE` di SQL](database/sql-select-vs-dml-output.md)
 - **JavaScript**
   - [Mengambil Data Server dengan `fetch`, `async/await`, dan `try...catch`](javascript/fetch-api-async.md)
   - [Menyaring Data dengan `.filter()`, `.includes()`, dan Operator `&&`](javascript/array-filter-dan-pencarian.md)
@@ -21,6 +22,7 @@ Catatan perjalanan belajarku dalam memahami pemrograman dan pengembangan web. Be
   - [Mencegah Input Spasi Kosong dengan `.trim()`](javascript/string-trim-validation.md)
   - [Menggabungkan Method Array (*Method Chaining*: `.filter()` + `.reduce()`)](javascript/method-chaining.md)
   - [Mengubah Bentuk Data Array dengan `.map()`](javascript/array-map-transform.md)
+  - [Mengubah Objek ke Teks JSON dengan `JSON.stringify()` dan `JSON.parse()`](javascript/json-stringify-parse.md)
 
 ## Eksperimen & Latihan Kecil
 - [Latihan Schema Mapping](experiments/schema-mapping-practice.js)
