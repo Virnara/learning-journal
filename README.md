@@ -13,6 +13,7 @@ Catatan perjalanan belajarku dalam memahami pemrograman dan pengembangan web. Be
   - [Menyajikan File Frontend dengan `express.static()` dan Perbedaan Lokal vs GitHub](database/express-static-files.md)
   - [Membaca Data JSON Masuk dengan Middleware `express.json()`](database/express-json-middleware.md)
   - [Perbedaan Output `SELECT` vs `INSERT`, `UPDATE`, dan `DELETE` di SQL](database/sql-select-vs-dml-output.md)
+  - [HTTP Methods dan Sifat *Safe* vs *Idempotent*](database/http-methods-safe-idempotent.md)
 - **JavaScript**
   - [Mengambil Data Server dengan `fetch`, `async/await`, dan `try...catch`](javascript/fetch-api-async.md)
   - [Menyaring Data dengan `.filter()`, `.includes()`, dan Operator `&&`](javascript/array-filter-dan-pencarian.md)
